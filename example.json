@@ -1,0 +1,24 @@
+{
+  "type": "response",
+  "command": "stackTrace",
+  "success": true,
+  "body": {
+    "stackFrames": [
+      {
+        "id": 1,
+        "name": "example",
+        "line": 3,
+        "column": 1,
+        "source": {
+          "path": "c:\\demo\\app.js"
+        }
+      },
+      {
+        "id": 2,
+        "name": "bootstrap",
+        "line": 9,
+        "column": 1
+      }
+    ]
+  }
+}
